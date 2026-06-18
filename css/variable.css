@@ -1,0 +1,43 @@
+:root {
+  --orange: #ff6500;
+  --black: #151515;
+  --gray-text: #6a6a6a;
+  --border: #cacaca;
+  --bg-pill: #f8f8f8;
+  --page-bg: #ffffff;
+  --content-max: 1050px;
+  --page-side: max(5vw, 24px);
+}
+
+body {
+  background: var(--page-bg);
+  color: var(--black);
+  font-family: 'Albert Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+.page-wrap {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--page-side);
+}
+
+.mono { font-family: 'IBM Plex Mono', monospace; }
+.mono-regular { font-family: 'IBM Plex Mono', monospace; font-weight: 400; }
+.mono-medium { font-family: 'IBM Plex Mono', monospace; font-weight: 500; }
+
+.divider {
+  width: 100%;
+  height: 0.5px;
+  background: var(--border);
+  margin: 44px 0;
+}
+
+.gradient-text {
+  background: linear-gradient(106deg, #ff5171 16%, #ffa023 94%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

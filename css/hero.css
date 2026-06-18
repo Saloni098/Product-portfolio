@@ -1,0 +1,77 @@
+.hero {
+  padding-top: 160px;
+  padding-bottom: 0;
+}
+
+.hero-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 34px;
+}
+
+.hero-name-line {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-name-line .mono-regular {
+  font-size: 24px;
+  color: var(--black);
+}
+
+.hero-name-line .mono-medium {
+  font-size: 24px;
+  color: var(--orange);
+}
+
+.hero-tagline {
+  font-weight: 300;
+  font-size: 16px;
+  color: var(--black);
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--black);
+  color: #fff;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  margin-bottom: 32px;
+}
+
+.btn-primary:hover {
+  opacity: 0.85;
+}
+
+.btn-primary svg {
+  flex-shrink: 0;
+}
+
+.contact-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-label {
+  font-weight: 300;
+  font-style: italic;
+  font-size: 16px;
+}
+
+.contact-email {
+  font-size: 16px;
+  font-weight: 400;
+}

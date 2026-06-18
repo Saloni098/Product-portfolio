@@ -1,0 +1,47 @@
+nav {
+  position: fixed;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  background: rgba(248, 248, 248, 0.3);
+  border: 0.5px solid #CACACA;
+  border-radius: 12px;
+  padding: 14px 24px;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(12px);
+  white-space: nowrap;
+}
+
+nav a {
+  font-family: 'Albert Sans', sans-serif;
+  font-size: 14px;
+  text-decoration: none;
+  color: var(--gray-text);
+  transition: color 0.2s;
+  position: relative;
+}
+
+nav a.active {
+  color: var(--black);
+  font-weight: 500;
+}
+
+nav a.active::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--black);
+}
+
+nav a:hover {
+  color: var(--black);
+}
